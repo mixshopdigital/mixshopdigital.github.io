@@ -28,6 +28,21 @@
 <link rel="stylesheet" href="css/estilos.css?v=20261110d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Mix Shop Digital", "url": "https://mixshopdigital.com.py/", "logo": "https://mixshopdigital.com.py/img/logo-mixshop-digital.png", "slogan": "Herramientas inteligentes que simplifican tu vida.", "areaServed": "PY", "sameAs": ["https://www.instagram.com/mixshop_digital/", "https://www.tiktok.com/@mix.shop.digital", "https://www.youtube.com/@MixShopDigitalPy", "https://www.facebook.com/profile.php?id=61595756501799", "https://www.pinterest.com/mixshopdigital/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+595994638426", "contactType": "sales", "availableLanguage": "es"}}</script>
 <script data-goatcounter="https://mixshopdigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Mix Shop Digital", "alternateName": "MixShop Digital", "url": "https://mixshopdigital.com.py/", "inLanguage": "es-PY"}</script>
+<style>
+.menu a.menu-tienda{position:relative;display:inline-flex;align-items:center;gap:9px;padding:13px 24px 13px 18px;margin:0 6px;font-size:1.08rem;font-weight:800;line-height:1;color:#fff;background:linear-gradient(135deg,#FF9A1F 0%,#FF6A00 50%,#E63900 100%);border:0;border-radius:999px;box-shadow:0 8px 22px rgba(255,106,0,.5),inset 0 1px 0 rgba(255,255,255,.35);white-space:nowrap;text-decoration:none;animation:mt-latido 2.4s ease-in-out infinite;transition:transform .2s}
+.menu a.menu-tienda:hover{transform:scale(1.08);filter:brightness(1.06)}
+.menu a.menu-tienda::before{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid rgba(255,122,0,.6);pointer-events:none;animation:mt-onda 2.4s ease-out infinite}
+.menu-tienda .carrito{width:30px;height:28px;flex:none;overflow:visible;animation:mt-rueda 2.4s ease-in-out infinite}
+.menu-tienda .item{animation:mt-cae 2.4s ease-in infinite}
+.menu-tienda .mt-b{position:absolute;top:-11px;right:-4px;padding:3px 9px;border-radius:999px;background:#0B2A7A;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.02em;box-shadow:0 3px 8px rgba(11,42,122,.45);animation:mt-bal 2.4s ease-in-out infinite}
+@keyframes mt-latido{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes mt-onda{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.28,1.7);opacity:0}}
+@keyframes mt-rueda{0%,55%,100%{transform:translateX(0) rotate(0)}65%{transform:translateX(3px) rotate(-7deg)}80%{transform:translateX(-2px) rotate(5deg)}}
+@keyframes mt-cae{0%{transform:translateY(-9px);opacity:0}15%{opacity:1}55%{transform:translateY(9px);opacity:1}62%,100%{transform:translateY(9px);opacity:0}}
+@keyframes mt-bal{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-1px)}}
+@media (max-width:900px){.menu a.menu-tienda{margin:6px 0;justify-content:center;font-size:1.1rem}}
+@media (prefers-reduced-motion:reduce){.menu a.menu-tienda,.menu a.menu-tienda::before,.menu-tienda .carrito,.menu-tienda .item,.menu-tienda .mt-b{animation:none}}
+</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -41,7 +56,7 @@
   <button class="boton-menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="menu" id="menu" aria-label="Principal">
    <a href="#soluciones">Soluciones</a>
-   <a class="menu-tienda" href="https://tienda.mixshopdigital.com.py/" title="Tienda online Mix Shop: envío gratis en todo Paraguay">🛍️ Tienda online</a>
+   <a class="menu-tienda" href="https://tienda.mixshopdigital.com.py/" title="Tienda online Mix Shop: envío gratis en todo Paraguay"><svg class="carrito" viewBox="0 0 36 34" aria-hidden="true"><circle class="item" cx="19" cy="6" r="3" fill="#FFD23F"/><path d="M3 5h5l3.4 15a2.2 2.2 0 0 0 2.2 1.7h11.8a2.2 2.2 0 0 0 2.2-1.7L30 11H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle class="rueda" cx="14" cy="28" r="2.6" fill="currentColor"/><circle class="rueda" cx="25" cy="28" r="2.6" fill="currentColor"/></svg><span class="mt-t">Tienda online</span><span class="mt-b">Envío gratis</span></a>
    <a href="#como-trabajamos">Cómo trabajamos</a>
    <a href="instalacion/">Instalación</a>
    <a href="gratis/">Materiales gratis</a>
